@@ -39,10 +39,10 @@
         {
           "id": "event",
           "name": "限时礼包",
-          "price": 8.8,
+          "price": 28.8,
           "big": 1,
           "middle": 1,
-          "small": 688,
+          "small": 2600,
           "herb": 91,
           "wood": 39,
           "pill": 21
@@ -108,12 +108,12 @@
         {
           "id": "event",
           "name": "限时礼包",
-          "price": 10.3,
+          "price": 28.8,
           "big": 1,
           "middle": 1,
-          "small": 1100,
-          "extra": 18,
-          "obsidian": 1393
+          "small": 3000,
+          "extra": 0,
+          "obsidian": 3750
         }
       ],
       "materials": [
@@ -322,9 +322,9 @@
         {
           "id": "event",
           "name": "限时礼包",
-          "price": 7.3,
-          "stones": 188,
-          "unitPrice": 25.8
+          "price": 25.8,
+          "stones": 800,
+          "unitPrice": 31
         }
       ],
       "materials": [
@@ -376,10 +376,10 @@
         {
           "id": "limited",
           "name": "限时礼包",
-          "price": 7.3,
-          "big": 4,
+          "price": 26.8,
+          "big": 20,
           "middle": 7,
-          "small": 28,
+          "small": 140,
           "yield": [
             70,
             40,
